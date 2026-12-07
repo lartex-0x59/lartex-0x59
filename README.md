@@ -1,10 +1,10 @@
 # Hi there! I'm Yugo Ikeda 👋
 
-その辺にいる TeX 言語者（日本の中学2年生）です。 興味の向くままに開発してます！ その辺で浮かんでます(?)
+その辺にいる TeX 言語者（日本の中学2年生）です． 興味の向くままに開発してます！ その辺で浮かんでます(?)
 
 *I'm a TeX enthusiast from Japan, currently a second-year junior high school student.I enjoy developing things driven by curiosity and interests.Just floating around somewhere (?)*
 
-TeXは神! LaTeXは神! その辺にいるTeX信者です。
+TeXは神! LaTeXは神! その辺にいるTeX信者です．
 みなさんもTeXしましょう!!!!
 
 - ペンネーム (Pen name): 楠原 朔 (Saku Kusunohara)
@@ -24,7 +24,7 @@ TeXは神! LaTeXは神! その辺にいるTeX信者です。
 
 - **実用的に利用可能 Practically usable:** TeX
 - **学習中 Currently learning:** C/C++, HTML / CSS / JavaScript, R, CWEB, Pascal(WEB2C...)
-- **備考 Remarks:** C言語では配列・ポインタ・構造体について学習済みで、現在は `malloc` / `free` による動的メモリ確保について学んでいます。
+- **備考 Remarks:** C言語では配列・ポインタ・構造体について学習済みで、現在は `malloc` / `free` による動的メモリ確保について学んでいます．
   - In C, I have learned about arrays, pointers, and structures. I am currently studying dynamic memory allocation using `malloc` / `free`.
 
 ### フレームワーク・開発環境 Frameworks & Environments
@@ -43,8 +43,14 @@ TeXは神! LaTeXは神! その辺にいるTeX信者です。
 - **TeX言語とその関連システムに関する解説本**
   - *A Guidebook to the TeX Language and Its Related Systems*
   - 🔗 リンク準備中 Coming soon!
-  - 執筆が予定より遅れています。申し訳ございません！
+  - 執筆が予定より遅れています．申し訳ございません！
   - The writing schedule has been delayed. Sorry for the wait!
+
+- **tex.web（Knuth 作，TeX のプログラムと解説）の解説文の日本語訳です．**
+  - *Japanese translation of the documentation in tex.web.*
+  - 🔗 リンク準備中 Coming soon!
+  - 執筆を2026/12/07に開始しました．
+  - I began writing on December 7, 2026.
 
 - **ターミナルで動くポモドーロタイマー・計算機**
   - *Terminal-based Pomodoro Timer and Calculator*
@@ -57,7 +63,7 @@ TeXは神! LaTeXは神! その辺にいるTeX信者です。
 - **e-(u)pTeX向けマクロ: lxplmac**
   - *Macros for e-(u)pTeX: lxplmac*
   - 🔗 公開準備中 Coming soon!
-  - 現在、禁則処理の設定やガイドの制作が遅れています。完了次第公開します。
+  - 現在、禁則処理の設定やガイドの制作が遅れています．完了次第公開します.
   - Documentation and line-breaking configuration are still in progress. I plan to publish the project once they are ready.
 
 ## 連絡先 Contacts
