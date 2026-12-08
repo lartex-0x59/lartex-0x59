@@ -16,7 +16,9 @@ TeXは神! LaTeXは神! その辺にいるTeX信者です．
 <img height="20" src="https://qiita-badge.apiapi.app/s/lartex-0x59/posts.svg" />
 <!-- <img height="20" src="https://qiita-badge.apiapi.app/s/lartex-0x59/contributions.svg" /> -->
 
-[![My Skills](https://skillicons.dev/icons?i=latex,c,cpp,qt,r,lua,dotnet,md,html,css,js,ts,nodejs,bash,vscode,windows,discord,twitter)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=latex,c,cpp,qt,r,lua,dotnet,md,html,css,js,ts,nodejs,bash,vscode,windows,discord,twitter,blender,linux)](https://skillicons.dev)
+
+中の人的にBlenderは慣れるまでが遠く難しいと思っています
 
 ## 🛠 技術 Technologies
 
