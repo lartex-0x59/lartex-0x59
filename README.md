@@ -7,8 +7,8 @@
 TeXは神! LaTeXは神! その辺にいるTeX信者です．
 みなさんもTeXしましょう!!!!
 
+- 活動名 (Other alias): らーてくす (lartex-0x59)
 - ペンネーム (Pen name): 楠原 朔 (Saku Kusunohara)
-- 他活動名 (Other alias): らーてくす (lartex-0x59)
 - 名前 (Name): Yugo Ikeda (池田 有吾)
 - 誕生日 (Birthday): 2012年11月6日 (November 6, 2012)
 
