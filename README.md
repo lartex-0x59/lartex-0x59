@@ -25,7 +25,7 @@ TeXは神! LaTeXは神! その辺にいるTeX信者です．
 ### プログラミング言語 Programming Languages
 
 - **実用的に利用可能 Practically usable:** TeX
-- **学習中 Currently learning:** C/C++, Rust, CWEB, Pascal(WEB2C...), ~~GNU AS, HTML / CSS / JavaScript, R~~
+- **学習中 Currently learning:** C/C++, Rust, CWEB, Pascal(WEB2C...), GNU AS, ~~HTML / CSS / JavaScript, R~~
 - **備考 Remarks:** C言語では配列・ポインタ・構造体について学習済みで、現在は `malloc` / `free` による動的メモリ確保について学んでいます．
   - In C, I have learned about arrays, pointers, and structures. I am currently studying dynamic memory allocation using `malloc` / `free`.
 
@@ -56,6 +56,9 @@ TeXは神! LaTeXは神! その辺にいるTeX信者です．
 
 - **ターミナルで動くポモドーロタイマー・計算機**
   - *Terminal-based Pomodoro Timer and Calculator*
+  - [latomafit](https://github.com/lartex-0x59/latomafit)
+  - This repository has been renamed from pomodoro-c to latomafit.
+  - このリポジトリはpomodoro-cからlatomafitへ名称が変更されました
   - [lartex-0x59-pomodoro-c](https://github.com/lartex-0x59/lartex-0x59-pomodoro-c)
 
 - **中学二年生の自由研究で制作したプロジェクトなど**
